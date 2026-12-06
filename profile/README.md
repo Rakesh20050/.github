@@ -40,10 +40,12 @@ Our mission is to **build a strong open-source culture** in campus and beyond, w
  </div>
 
 **Core Team:**  
-- Lead – Yamini Tantuway  
-- Co-Lead – Aditya Gandhad
-- Managing Director - Karthik V P
-- Secretary – Himashree  
+- Lead – Riddhima Utreja
+- Co-Lead – C Bindhu Rekha
+- Club coordinator - Bharat Kumar S
+- Technical Lead - Milind Kaithwas
+- Events Lead - Aishwarya Gadela
+- Social Media & Design Lead - K Lipika Shree 
  
 ---
 <div align="center"> 
@@ -56,8 +58,10 @@ We welcome everyone interested in coding and open source!<br>
 👉 Join us in building projects, learning together, and contributing to the community.  
 
 - 📩 Contact: oscodecit@cambridge.edu.in
-- 🌐 Website: 
-- 🐙 GitHub: [github.com/oscode-cit](https://github.com/oscode-cit)  
+- 🌐 Website: [oscodecit.in](https://www.oscodecit.in/)
+- 💼 LinkedIn: [linkedin.com/company/oscodecit](https://www.linkedin.com/company/oscodecit/)
+- 🐙 GitHub: [github.com/oscode-cit](https://github.com/oscode-cit)
+- 📸 Instagram: [instagram.com/oscodecit](https://www.instagram.com/oscodecit)
 
 
 
